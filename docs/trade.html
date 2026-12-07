@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade — Postern</title>
+<link rel="stylesheet" href="assets/postern.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="nav__brand" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 2 V22" stroke-width="2"/><path d="M5 4 H7"/><path d="M5 8 H4"/><path d="M5 12 H7"/><path d="M5 16 H4"/><path d="M5 20 H7"/><path d="M19 2 V22" stroke-width="2"/><path d="M19 4 H17"/><path d="M19 8 H20"/><path d="M19 12 H17"/><path d="M19 16 H20"/><path d="M19 20 H17"/><circle cx="12" cy="9" r="2.2"/><path d="M10.2 11 L13.8 11 L13 18 L11 18 Z"/></svg>
+    <span>postern</span>
+  </a>
+  <div class="nav__links">
+    <a href="markets.html">Markets</a>
+    <a href="trade.html">Trade</a>
+    <a href="reserves.html">Reserves</a>
+  </div>
+  <span class="badge badge--warn">Demo · mock data</span>
+</nav>
+
+<section style="padding-top:24px">
+  <div class="container">
+    <div class="row" style="margin-bottom:12px">
+      <div style="display:flex;align-items:center;gap:12px">
+        <h2 style="margin:0">XYQ / USDC</h2>
+        <span class="badge badge--pq">PQ · Dilithium L1</span>
+      </div>
+      <div class="mono" id="top-price" style="font-size:20px;color:var(--signal-green)">—</div>
+    </div>
+
+    <div class="trade-grid">
+      <div class="card" style="padding:12px">
+        <h3 class="small-label">Order book</h3>
+        <div class="orderbook">
+          <div class="orderbook__head"><span>Price</span><span>Qty</span><span>Total</span></div>
+          <div id="ob-asks"></div>
+          <div id="ob-spread" class="orderbook__spread">—</div>
+          <div id="ob-bids"></div>
+        </div>
+      </div>
+
+      <div class="card" style="padding:16px;display:flex;flex-direction:column">
+        <h3 class="small-label">Chart</h3>
+        <svg viewBox="0 0 400 200" style="width:100%;height:200px;margin:12px 0" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#B87333" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#B87333" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,150 L20,140 L40,155 L60,130 L80,145 L100,120 L120,125 L140,100 L160,110 L180,95 L200,105 L220,80 L240,90 L260,75 L280,85 L300,60 L320,70 L340,55 L360,65 L380,45 L400,55 L400,200 L0,200 Z" fill="url(#cg)"/>
+          <path d="M0,150 L20,140 L40,155 L60,130 L80,145 L100,120 L120,125 L140,100 L160,110 L180,95 L200,105 L220,80 L240,90 L260,75 L280,85 L300,60 L320,70 L340,55 L360,65 L380,45 L400,55" fill="none" stroke="#B87333" stroke-width="2"/>
+        </svg>
+        <h3 class="small-label" style="margin-top:12px">Recent trades</h3>
+        <div class="orderbook" style="margin-top:8px">
+          <div class="orderbook__head"><span>Price</span><span>Qty</span><span>Time</span></div>
+          <div id="ob-trades"></div>
+        </div>
+      </div>
+
+      <div class="card" style="padding:16px">
+        <h3 class="small-label">Place order</h3>
+        <div class="seg" style="margin:12px 0">
+          <button class="active" id="btn-buy">Buy</button>
+          <button class="sell" id="btn-sell">Sell</button>
+        </div>
+        <form class="form" onsubmit="event.preventDefault();alert('Demo only. Sprint 2 wires this to POST /orders.')">
+          <label>Type</label>
+          <select><option>Limit</option><option>Market</option></select>
+          <label>Price (USDC)</label>
+          <input class="mono" value="1.2843">
+          <label>Quantity (XYQ)</label>
+          <input class="mono" value="100.00">
+          <label>Total (USDC)</label>
+          <input class="mono" value="128.43" readonly>
+          <button class="btn btn--primary" style="justify-content:center;margin-top:8px">Post order</button>
+        </form>
+        <div style="margin-top:16px;font-size:12px;color:var(--muted)">
+          Balances · USDC <span class="mono">1,234.56</span> · XYQ <span class="mono">500.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">Postern · <a href="index.html">Home</a> · <a href="markets.html">Markets</a></footer>
+<script src="assets/postern.js"></script>
+</body>
+</html>
