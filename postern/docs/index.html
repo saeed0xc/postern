@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postern — the private gate to the quantum-safe economy</title>
+<meta name="description" content="Postern is a small USDC-settled exchange for post-quantum cryptocurrencies. Proof of Reserves published hourly.">
+<link rel="stylesheet" href="assets/postern.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="nav__brand" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 2 V22" stroke-width="2"/><path d="M5 4 H7"/><path d="M5 8 H4"/><path d="M5 12 H7"/><path d="M5 16 H4"/><path d="M5 20 H7"/><path d="M19 2 V22" stroke-width="2"/><path d="M19 4 H17"/><path d="M19 8 H20"/><path d="M19 12 H17"/><path d="M19 16 H20"/><path d="M19 20 H17"/><circle cx="12" cy="9" r="2.2"/><path d="M10.2 11 L13.8 11 L13 18 L11 18 Z"/></svg>
+    <span>postern</span>
+  </a>
+  <div class="nav__links">
+    <a href="markets.html">Markets</a>
+    <a href="trade.html">Trade</a>
+    <a href="reserves.html">Reserves</a>
+  </div>
+  <a class="nav__cta" href="trade.html">Enter the gate</a>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge badge--pq">Post-quantum native</span>
+    <h1 style="margin-top:16px">The private gate to the <em>quantum-safe</em> economy.</h1>
+    <p>Postern is a small exchange for post-quantum cryptocurrencies, settled in USDC. Proof of Reserves published hourly. Every withdrawal requires your approval.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+      <a href="markets.html" class="btn btn--primary">Browse markets →</a>
+      <a href="reserves.html" class="btn btn--ghost">Verify reserves</a>
+    </div>
+    <div class="hero__stats">
+      <div><span class="mono">$4,218,394</span><small>USDC in reserves</small></div>
+      <div><span class="mono">1,284</span><small>verified users</small></div>
+      <div><span class="mono">0</span><small>incidents to date</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="row" style="margin-bottom:20px">
+      <h2 style="margin:0">Live markets</h2>
+      <a href="markets.html" class="muted" style="font-size:13px">All markets →</a>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden">
+      <table class="data" id="markets-table">
+        <thead><tr><th>Pair</th><th>Price</th><th>24h</th><th>24h volume</th><th>Type</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Why Postern</h2>
+    <div class="grid-4">
+      <div class="card card--hover">
+        <h3>Proof of Reserves, hourly</h3>
+        <p>A Merkle root of every user balance is published every hour. Anyone can prove their balance is included without revealing it. No "trust us."</p>
+      </div>
+      <div class="card card--hover">
+        <h3>Withdrawals never instant</h3>
+        <p>Every withdrawal waits 10 minutes and requires TOTP + email confirmation. This single delay is the most effective anti-theft control that exists.</p>
+      </div>
+      <div class="card card--hover">
+        <h3>USDC-only settlement</h3>
+        <p>No fiat rails, no banks, no payment processors. Every pair settles in USDC. Simpler, fewer attack surfaces, no jurisdictional surprises.</p>
+      </div>
+      <div class="card card--hover">
+        <h3>Post-quantum by design</h3>
+        <p>Wallet integration for Dilithium, SPHINCS+ and Kyber chains. Classical ECDSA only where a chain forces it, always with a documented PQ fallback.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  Postern · demo build · <a href="reserves.html">Proof of Reserves</a> · <a href="markets.html">Markets</a>
+</footer>
+
+<script src="assets/postern.js"></script>
+</body>
+</html>

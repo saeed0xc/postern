@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markets — Postern</title>
+<link rel="stylesheet" href="assets/postern.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="nav__brand" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 2 V22" stroke-width="2"/><path d="M5 4 H7"/><path d="M5 8 H4"/><path d="M5 12 H7"/><path d="M5 16 H4"/><path d="M5 20 H7"/><path d="M19 2 V22" stroke-width="2"/><path d="M19 4 H17"/><path d="M19 8 H20"/><path d="M19 12 H17"/><path d="M19 16 H20"/><path d="M19 20 H17"/><circle cx="12" cy="9" r="2.2"/><path d="M10.2 11 L13.8 11 L13 18 L11 18 Z"/></svg>
+    <span>postern</span>
+  </a>
+  <div class="nav__links">
+    <a href="markets.html">Markets</a>
+    <a href="trade.html">Trade</a>
+    <a href="reserves.html">Reserves</a>
+  </div>
+  <span class="badge badge--ok">Live</span>
+</nav>
+
+<section style="padding:60px 0">
+  <div class="container">
+    <h2>All markets</h2>
+    <p class="dim" style="margin-bottom:24px">Selective listing. Only chains with verifiable PQ signature schemes and real on-chain liquidity.</p>
+    <div class="card" style="padding:0;overflow:hidden">
+      <table class="data" id="markets-table">
+        <thead><tr><th>Pair</th><th>Price</th><th>24h</th><th>24h volume</th><th>Type</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">Postern · <a href="index.html">Home</a> · <a href="reserves.html">Reserves</a></footer>
+<script src="assets/postern.js"></script>
+</body>
+</html>
